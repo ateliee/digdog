@@ -1,0 +1,23 @@
+keys,en,ja
+UI_START_GAME,Start Game,ゲームスタート
+UI_CONTINUE,Continue,続きから
+UI_SKILL_UPGRADE,Skill Upgrade,スキル強化
+UI_SHOP_HEAL,Recover Stamina,体力回復
+UI_SHOP_UPGRADE,Upgrade Equipment,装備強化
+UI_SHOP_ITEM,Buy Items,アイテム購入
+UI_STAMINA,Stamina: {val},体力: {val}
+UI_COINS,Coins: {val},コイン: {val}
+UI_DEPTH,Depth: {val}m,深度: {val}m
+UI_INVENTORY,Inventory: {cur}/{max},インベントリ: {cur}/{max}
+MSG_STAMINA_LOW,Warning: Stamina is low!,警告：体力が少なくなっています！
+MSG_GAME_OVER,Game Over,ゲームオーバー
+MSG_RETURN_SURFACE,Return to Surface,地上に戻る
+ITEM_COAL,Coal,石炭
+ITEM_COPPER,Copper,銅
+ITEM_IRON,Iron,鉄
+ITEM_DIAMOND,Diamond,ダイヤ
+UPGRADE_SPEED,Dig Speed Up,切削速度アップ
+UPGRADE_POWER,Dig Power Up,切削パワーアップ
+UPGRADE_MOVE,Move Speed Up,移動速度アップ
+UPGRADE_RADAR,Vision Range Up,表示範囲拡大
+ITEM_LIGHT,Light,ライト

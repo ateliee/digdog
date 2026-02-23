@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://scripts/main/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/entities/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="3_hud"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0.12, 0.12, 0.12, 1)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(32, -128)
+
+[node name="HUD" parent="." instance=ExtResource("3_hud")]
+
+[node name="SurfaceShopArea" type="Area2D" parent="."]
+position = Vector2(0, -64)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SurfaceShopArea"]
+polygon = PackedVector2Array(-300, -100, 300, -100, 300, 100, -300, 100)
+
+[node name="SurfaceLabel" type="Label" parent="."]
+offset_left = -100.0
+offset_top = -120.0
+offset_right = 100.0
+offset_bottom = -90.0
+text = "Press UP to Open Shop"
+horizontal_alignment = 1
