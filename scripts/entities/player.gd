@@ -9,7 +9,7 @@ var facing_dir: Vector2 = Vector2.DOWN
 var is_digging: bool = false
 var dig_cooldown: float = 0.0
 var anim_timer: float = 0.0
-var anim_state: int = 0 # 0=Idle, 1=Walk, 2=Jump, 3=Dig
+var anim_state: int = 0 # 0=Idle, 1=Walk, 2=Jump, 3=DigSide, 4=DigDown
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var light: PointLight2D = $PointLight2D
@@ -48,7 +48,10 @@ func _physics_process(delta: float) -> void:
 
 	# Determine animation state
 	if is_digging:
-		anim_state = 3
+		if facing_dir == Vector2.DOWN:
+			anim_state = 4 # DigDown
+		else:
+			anim_state = 3 # DigSide
 	elif not is_on_floor():
 		anim_state = 2
 	elif direction != 0:
